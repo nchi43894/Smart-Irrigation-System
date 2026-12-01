@@ -1,0 +1,24 @@
+# Build & IDE
+build/
+Debug/
+Release/
+.vscode/
+__pycache__/
+*.o
+*.elf
+*.hex
+*.bin
+
+# Altium Designer & PCB
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+*.zip
+
+# Database & OS
+*.db
+*.sqlite
+*.sqlite3
+Thumbs.db
+.DS_Store
